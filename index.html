@@ -3,120 +3,169 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Professional E-Commerce Website</title>
+    <title>ShopEase | Professional E-Commerce</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Header -->
-    <header>
-        <div class="logo">
-            <h2>ShopEase</h2>
-        </div>
+<!-- ================= HEADER ================= -->
 
-        <nav>
-            <a href="#">Home</a>
-            <a href="#">Products</a>
-            <a href="#">About</a>
-            <a href="#">Contact</a>
-        </nav>
-    </header>
+<header>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <h1>Welcome to ShopEase</h1>
-        <p>
-            Discover premium quality products at affordable prices.
-            Shop the latest collections with fast delivery and secure payments.
-        </p>
+    <div class="logo">
+        <h2>🛒 ShopEase</h2>
+    </div>
 
-        <img src="images/banner.jpg.png" alt="Shopping Banner">
+    <nav>
 
-        <br><br>
+        <a href="#">Home</a>
+        <a href="#products">Products</a>
+        <a href="#todo">Wishlist</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
 
-        <button onclick="showMessage()">Shop Now</button>
-    </section>
+    </nav>
 
-    <!-- Featured Products -->
-    <section class="products">
+</header>
 
-        <h2>Featured Products</h2>
+<!-- ================= HERO CAROUSEL ================= -->
 
-        <div class="product-container">
+<!-- Hero Section -->
 
-            <div class="product-card">
-                <img src="images/product1.jpg.png" alt="Gaming Laptop">
-                <h3>Gaming Laptop</h3>
-                <p>₹79,999</p>
-                <a href="#">Buy Now</a>
-            </div>
+<section class="hero">
 
-            <div class="product-card">
-                <img src="images/product2.jpg.png" alt="Smartphone">
-                <h3>Smartphone</h3>
-                <p>₹24,999</p>
-                <a href="#">Buy Now</a>
-            </div>
+    <div class="hero-content">
 
-            <div class="product-card">
-                <img src="images/product3.jpg.png" alt="Headphones">
-                <h3>Wireless Headphones</h3>
-                <p>₹3,999</p>
-                <a href="#">Buy Now</a>
-            </div>
+        <div class="hero-text">
+
+            <h1>Welcome to ShopEase</h1>
+
+            <p>
+                Discover premium quality products at affordable prices.
+                Shop the latest collections with fast delivery,
+                secure payments, and exciting discounts.
+            </p>
+
+            <button onclick="showMessage()">
+                Shop Now
+            </button>
 
         </div>
 
-    </section>
+        <div class="hero-image">
 
-    <!-- About -->
-     <section class="todo">
+            <img src="images/banner.jpg.png" alt="Shopping Banner">
 
-    <h2>Shopping List</h2>
+        </div>
 
-    <input type="text" id="taskInput" placeholder="Enter Product">
+    </div>
 
-    <button onclick="addTask()">Add</button>
+</section>
+
+<!-- ================= PRODUCTS ================= -->
+
+<section class="products">
+
+    <h2>Featured Products</h2>
+
+    <div id="loader">
+        Loading Products...
+    </div>
+
+    <div class="product-container" id="productContainer">
+    </div>
+
+</section>
+<!-- ================= SHOPPING LIST ================= -->
+
+<section class="todo" id="todo">
+
+    <h2>Shopping Wishlist</h2>
+
+    <input
+        type="text"
+        id="taskInput"
+        placeholder="Enter Product Name">
+
+    <button onclick="addTask()">
+
+        Add Product
+
+    </button>
 
     <ul id="taskList"></ul>
 
 </section>
-    <section class="about">
-        <h2>About Us</h2>
 
-        <p>
-            ShopEase is a modern e-commerce platform offering quality products,
-            secure online shopping, and excellent customer support.
-            Our goal is to provide the best shopping experience to our customers.
-        </p>
-    </section>
+<!-- ================= ABOUT ================= -->
 
-    <!-- Contact -->
-    <!-- Contact -->
-<section class="contact">
+<section class="about" id="about">
+
+    <h2>About ShopEase</h2>
+
+    <p>
+
+        ShopEase is a modern online shopping platform developed using
+        HTML, CSS and JavaScript.
+
+        This project demonstrates responsive web design,
+        API integration, image carousel,
+        form validation and dynamic DOM manipulation.
+
+    </p>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section class="contact" id="contact">
 
     <h2>Contact Us</h2>
 
     <form id="contactForm">
 
-        <input type="text" id="name" placeholder="Enter Your Name">
+        <input
+            type="text"
+            id="name"
+            placeholder="Enter Your Name">
 
-        <input type="email" id="email" placeholder="Enter Your Email">
+        <input
+            type="email"
+            id="email"
+            placeholder="Enter Your Email">
 
-        <textarea id="message" placeholder="Enter Your Message"></textarea>
+        <textarea
+            id="message"
+            placeholder="Enter Your Message"></textarea>
 
-        <button type="submit">Send</button>
+        <button type="submit">
+
+            Send Message
+
+        </button>
 
     </form>
 
 </section>
 
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 ShopEase. All Rights Reserved.</p>
-    </footer>
+<!-- ================= FOOTER ================= -->
 
-    <script src="script.js"></script>
+<footer>
+
+    <p>
+
+        © 2026 ShopEase |
+
+        Professional E-Commerce Website |
+
+        ApexPlanet Internship Task 3
+
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
 
 </body>
 </html>
